@@ -178,8 +178,10 @@ php2SFScan/
 
 ## License
 
-No license file is shipped with this repository. If you want others to reuse the code,
-add a license of your choice before publishing.
+MIT © 2026 Rez Hunting — see [LICENSE](LICENSE). You may use, modify and redistribute
+the code, including commercially, as long as the copyright notice and permission notice
+are kept. The software is provided "as is", without warranty of any kind; staying inside
+an authorized testing scope remains your responsibility.
 
 ## Credits
 
