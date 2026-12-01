@@ -1,0 +1,48 @@
+# NOTICE
+
+`php2SFScan` is an independent implementation. It was informed by the publicly
+documented behavior of three upstream projects and by authoritative vulnerability
+advisories, but **no upstream source code, payload file, comment block or license
+header was copied**.
+
+## Upstream references
+
+| Project | Revision audited | License finding | Use |
+|---|---|---|---|
+| https://github.com/assetnote/php2shell-scanner | `052b56ef4f9bf674aa31ac645068144747bade3d` | MIT `LICENSE` file present (Copyright (c) 2026 Assetnote) | Behavior/documentation reference; no code copied |
+| https://github.com/JoasASantos/php2shell-scanner | `5394f449ec574f2519deeaefe7c50ee0890367a7` | README says MIT; no LICENSE file; GitHub license API `null` | Behavior/documentation reference only; no code copied |
+| https://github.com/Boreas37/CVE-2026-64638-PoC-XSS2Shell- | `348323df940cafc7da86b9f56c5c5a702da79fd8` | README references MIT LICENSE; file absent; GitHub license API `null` | Behavior/documentation reference only; no code copied |
+
+The Assetnote project now carries a valid MIT license. That grant is recorded
+here for attribution. This project still contains an independent
+reimplementation rather than a copy of Assetnote code, so no upstream source
+files are redistributed. The JoasASantos and Boreas37 revisions audited here did
+not contain a confirmed license grant; their behavior was reimplemented from
+public documentation and advisories without copying code. If those projects
+clarify their licenses, review the integration before copying any code.
+
+## Vulnerability references
+
+- CVE-2026-109618 — NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-109618
+  - GitHub Security Advisory: GHSA-w8hw-w9fx-j79w
+  - https://www.openwall.com/lists/oss-security/2026/10/21/6
+- CVE-2026-109619 — NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-109619
+  - GitHub Security Advisory: GHSA-6wmf-4rv5-p3rp
+  - https://www.openwall.com/lists/oss-security/2026/10/21/16
+- CVE-2026-64638 — NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-64638
+  - GitHub Security Advisory: GHSA-52p2-r8wf-jcrf
+  - WordPress 7.0.3 release: https://wordpress.org/news/2026/08/wordpress-7-0-3-release/
+
+## Excluded upstream functionality
+
+The following were reviewed and deliberately not implemented: crt.sh/subfinder
+recon, Shodan/Censys enrichment, automatic origin discovery/bypass, hidden-origin
+scanning, leak-file/`.env` probing, the full XSS2Shell OAuth/REST/plugin-upload/
+shell chain, upstream-size resource-exhaustion probes, and local `php -r`
+scanning.
+
+See `docs/upstream_audit.md` for the full audit.
+
+## Project attribution
+
+Created by Rez Hunting — https://github.com/hunt0x110
