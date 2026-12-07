@@ -13,7 +13,7 @@ import socket
 import pytest
 
 
-@pytest.fixture(autouse=True)
+@pytest.fixture
 def localhost_uses_ipv4_fixture(monkeypatch):
     """Make localhost deterministic for fixtures bound to IPv4 loopback."""
     real_getaddrinfo = socket.getaddrinfo
