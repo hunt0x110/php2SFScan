@@ -5,12 +5,15 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "php2sfscan"
 version = "2.1.0"
-description = "Evidence-driven, scope-aware PHP/WordPress vulnerability scanner"
+description = "Evidence-driven, scope-aware PHP and WordPress vulnerability scanner for authorized testing"
 requires-python = ">=3.9"
 authors = [{ name = "Rez Hunting" }]
+keywords = ["php", "wordpress", "vulnerability-scanner", "cve", "security", "evidence-based", "authorized-testing"]
 
 [project.urls]
-Homepage = "https://github.com/hunt0x110"
+Homepage = "https://github.com/hunt0x110/php2SFScan"
+Repository = "https://github.com/hunt0x110/php2SFScan"
+Documentation = "https://github.com/hunt0x110/php2SFScan#readme"
 
 [project.scripts]
 php2SFScan = "php2sfscan.cli:main"
