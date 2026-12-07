@@ -1,3 +1,7 @@
+import pytest
+
+pytestmark = pytest.mark.usefixtures("localhost_uses_ipv4_fixture")
+
 import json
 import re
 

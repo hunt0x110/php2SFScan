@@ -1,5 +1,7 @@
 # php2SFScan
 
+[![CI](https://github.com/hunt0x110/php2SFScan/actions/workflows/ci.yml/badge.svg)](https://github.com/hunt0x110/php2SFScan/actions/workflows/ci.yml)
+
 **اسکنر آسیب‌پذیری PHP / وردپرس بر پایهٔ شواهد — فقط برای آزمایشگاه و تست مجاز.**
 
 > [!WARNING]
